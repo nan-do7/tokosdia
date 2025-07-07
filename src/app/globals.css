@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CSS untuk tombol "Muat Lebih Banyak" */
+.muat-lebih-banyak-button {
+  @apply bg-white; /* Warna latar belakang putih */
+  @apply text-green-600; /* Warna teks hijau */
+  @apply border border-green-600; /* Border hijau */
+  @apply rounded-lg; /* Sudut sedikit membulat */
+  @apply px-6 py-3; /* Padding horizontal dan vertikal */
+  @apply font-semibold; /* Tebal teks */
+  @apply cursor-pointer; /* Kursor berubah saat dihover */
+  @apply hover:bg-green-50; /* Efek hover: latar belakang sedikit hijau */
+  @apply transition-colors; /* Transisi halus saat hover */
+  @apply shadow-sm; /* Bayangan tipis */
+  @apply outline-none; /* Hapus outline default saat focus */
+}
